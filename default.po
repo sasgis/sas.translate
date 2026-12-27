@@ -7,8 +7,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
-"POT-Creation-Date: 2026-11-25 21:40\n"
-"PO-Revision-Date: 2026-11-25 21:40\n"
+"POT-Creation-Date: 2026-12-27 12:40\n"
+"PO-Revision-Date: 2026-12-27 12:40\n"
 "Last-Translator: Somebody <your.email@address.com>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -759,6 +759,10 @@ msgstr ""
 msgid "Are you sure you want to reset sensor?"
 msgstr ""
 
+#. frGeoCalc..flwpnlAreaAlg..lblAreaAlg..Caption
+msgid "Area calculation algorithm:"
+msgstr ""
+
 #. frmSettings..PageControl1..tsView..grdpnlUI..pnlUILeft..pnlAreaFormat..lblAreaFormat..Caption
 msgid "Area representation"
 msgstr ""
@@ -1015,6 +1019,12 @@ msgstr ""
 msgid "Cache and Other"
 msgstr ""
 
+#. frGeoCalc..chkUseCache..Caption
+msgid ""
+"Cache area and perimeter calculation "
+"results"
+msgstr ""
+
 #. Programmer's name for it: SAS_STR_CacheConvertionIsFinished
 msgid "Cache conversion is finished!"
 msgstr ""
@@ -1041,6 +1051,10 @@ msgstr ""
 #. frmCacheManager..Caption
 #. frmMain..actlstMain..actShowCacheManager..Caption
 msgid "Cache Manager"
+msgstr ""
+
+#. frGeoCalc..flwpnlCacheSize..lblCacheMaxEntries..Caption
+msgid "Cache size (entries):"
 msgstr ""
 
 #. frmMarkSystemConfigEdit..grpOptions..grdpnlOptions1..pnlCache..lblCacheSize..Caption
@@ -1613,6 +1627,10 @@ msgstr ""
 msgid "Copy tiles from selection to folder"
 msgstr ""
 
+#. frDebugInfoPerformance..pnlBottom..btnCopyToClipboard..Caption
+msgid "Copy to clipboard"
+msgstr ""
+
 #. frmMarksExplorer..tbpmnMarks..tbitmCopyAsText..Caption
 msgid "Copy to Clipboard as Text"
 msgstr ""
@@ -1773,6 +1791,10 @@ msgstr ""
 
 #. frmMarkSystemConfigEdit..grpDBType..Caption
 msgid "Database type"
+msgstr ""
+
+#. frGeoCalc..rgDatum..Caption
+msgid "Datum"
 msgstr ""
 
 msgid "Day Length"
@@ -2008,6 +2030,10 @@ msgstr ""
 
 #. frmMain..actlstMain..actDistanceCalculation..Caption
 msgid "Distance Calculation"
+msgstr ""
+
+#. frGeoCalc..flwpnlDistAlg..lblDistanceAlg..Caption
+msgid "Distance calculation algorithm:"
 msgstr ""
 
 #. frmSettings..PageControl1..tsView..grdpnlUI..pnlUILeft..pnlDistFormat..Label3..Caption
@@ -2474,6 +2500,14 @@ msgid ""
 "%s"
 msgstr ""
 
+#, object-pascal-format
+msgid ""
+"Failed to load the GeographicLib library!\n"
+"The built-in algorithms will be used instead.\n"
+"\n"
+"%s"
+msgstr ""
+
 #. Programmer's name for it: rsFailedSessionSave
 msgid "Failed to save session to file: "
 msgstr ""
@@ -2567,12 +2601,24 @@ msgstr ""
 msgid "Filter"
 msgstr ""
 
+#. frDebugInfoPerformance..pnlTop..chkFilterByClass..Caption
+msgid "Filter by Class:"
+msgstr ""
+
+#. frDebugInfoPerformance..pmFiltering..pmiCountIsGreaterOrEqual..Caption
+msgid "Filter by Count"
+msgstr ""
+
 #. frmMarksExplorerFilter..grpFilterByText..Caption
 msgid "Filter by placemark name and description"
 msgstr ""
 
 #. frmMarksExplorerFilter..grpFilterByType..Caption
 msgid "Filter by placemark type"
+msgstr ""
+
+#. frDebugInfoPerformance..pmFiltering..pmiTotalIsGreaterOrEqual..Caption
+msgid "Filter by Total"
 msgstr ""
 
 #. frElevationProfile..pmMain..mniFilterData..Caption
@@ -2585,6 +2631,11 @@ msgstr ""
 
 #, object-pascal-format
 msgid "Filter: \"%s\" (%d)"
+msgstr ""
+
+#. frDebugInfoPerformance..pnlBottom..lblFiltering..Hint
+#. frDebugInfoPerformance..pnlBottom..lblFiltering..Caption
+msgid "Filtering"
 msgstr ""
 
 #. Programmer's name for it: SAS_STR_Finished
@@ -2771,6 +2822,10 @@ msgstr ""
 msgid "GenShtab Maps Boundaries"
 msgstr ""
 
+#. frmSettings..PageControl1..tsGeoCalc..Caption
+msgid "Geo Calc"
+msgstr ""
+
 msgid "GeoCacher root folder:"
 msgstr ""
 
@@ -2935,6 +2990,10 @@ msgstr ""
 
 #. frmMain..actlstMain..actConfigMarksHide..Caption
 msgid "Hide All Placemarks"
+msgstr ""
+
+#. frDebugInfoPerformance..pnlBottom..chkHideEmtyRows..Caption
+msgid "Hide emty rows"
 msgstr ""
 
 #. frmFavoriteMapSetEditor..pnlMain..chkMergeLayers..Caption
@@ -3779,6 +3838,7 @@ msgstr ""
 msgid "My Marks"
 msgstr ""
 
+#. frDebugInfoPerformance..pmFiltering..pmiSortBy..pmiSortByName..Caption
 #. frFavoriteMapSetManager..pnlMapSets..lvMapSets......Caption
 #. frmMarkPictureConfig..pnlCaptions..lblName..Caption
 #. frmMarkCategoryEdit..pnlName..Label1..Caption
@@ -4827,6 +4887,11 @@ msgstr ""
 msgid "Requires:"
 msgstr ""
 
+#. frDebugInfoPerformance..pnlBottom..btnReset..Caption
+#. frDebugInfoPerformance..pmFiltering..pmiCountReset..Caption
+#. frDebugInfoPerformance..pmFiltering..pmiCountReset..Hint
+#. frDebugInfoPerformance..pmFiltering..pmiTotalReset..Caption
+#. frDebugInfoPerformance..pmFiltering..pmiTotalReset..Hint
 #. frmMain..actlstMain..actResetVersion..Caption
 #. frmFavoriteMapSetEditor..pnlMain..grdpnlHotKey1..pnlZoom..btnResetHotKey..Hint
 #. frmMarksExplorerFilter..pnlBottomButtons..btnReset..Caption
@@ -4855,6 +4920,12 @@ msgstr ""
 
 #. frmSettings..PageControl1..tsView..grdpnlUI..pnlUIRight..lblResize..Caption
 msgid "Resize Algorithm:"
+msgstr ""
+
+#. frGeoCalc..chkFixSelfIntersections..Caption
+msgid ""
+"Resolve polygon self-intersections before area "
+"calculation"
 msgstr ""
 
 #. frmMain..actlstMain..actViewNotMinimized..Caption
@@ -5009,6 +5080,10 @@ msgstr ""
 
 #. frmRegionProcess..pnlBottomButtons..tbxtlbrOperations..tbtmSaveToFile..Hint
 msgid "Save selection info to file"
+msgstr ""
+
+#. frDebugInfoPerformance..pnlBottom..btnSaveToFile..Caption
+msgid "Save to file ..."
 msgstr ""
 
 #. frmMarksExport..lblDest..Caption
@@ -5579,6 +5654,10 @@ msgstr ""
 
 #. Programmer's name for it: rsSolstice
 msgid "Solstice at"
+msgstr ""
+
+#. frDebugInfoPerformance..pmFiltering..pmiSortBy..Caption
+msgid "Sort by"
 msgstr ""
 
 #. frmCacheManager..pgcMain..tsConverter..grpSrc..Caption
@@ -6174,6 +6253,18 @@ msgstr ""
 msgid "Tools"
 msgstr ""
 
+#. frDebugInfoPerformance..pmFiltering..pmiSortBy..pmiSortByTotalAvg..Caption
+msgid "Total Average time"
+msgstr ""
+
+#. frDebugInfoPerformance..pmFiltering..pmiSortBy..pmiSortByTotalCount..Caption
+msgid "Total Count"
+msgstr ""
+
+#. frDebugInfoPerformance..pmFiltering..pmiSortBy..pmiSortByTotalTime..Caption
+msgid "Total Time"
+msgstr ""
+
 #. Programmer's name for it: SAS_STR_AllSaves
 msgid "Total to save:"
 msgstr ""
@@ -6228,6 +6319,18 @@ msgid "Turn the GPS module off"
 msgstr ""
 
 msgid "Turn the GPS module on"
+msgstr ""
+
+#. frDebugInfoPerformance..pmFiltering..pmiSortBy..pmiSortByUiAvg..Caption
+msgid "UI Average time"
+msgstr ""
+
+#. frDebugInfoPerformance..pmFiltering..pmiSortBy..pmiSortByUICount..Caption
+msgid "UI Count"
+msgstr ""
+
+#. frDebugInfoPerformance..pmFiltering..pmiSortBy..pmiSortByUiTime..Caption
+msgid "UI Time"
 msgstr ""
 
 #. Programmer's name for it: SAS_ERR_NoMaps
@@ -6356,6 +6459,10 @@ msgstr ""
 
 #. frmMain..actlstMain..actViewFillingMapMarkGradient..Caption
 msgid "Use Age Gradient"
+msgstr ""
+
+#. frGeoCalc..rgDatum....Items.Strings
+msgid "Use datum of the current map"
 msgstr ""
 
 #. Programmer's name for it: rsUseDeleted
@@ -6519,6 +6626,10 @@ msgid "WGS 84 / Geographic"
 msgstr ""
 
 msgid "WGS 84 / UTM (6 degree zones)"
+msgstr ""
+
+#. frGeoCalc..rgDatum....Items.Strings
+msgid "WGS84 (default)"
 msgstr ""
 
 #. frMarksGeneralOptions..grpLine..flwpnlPath..lblLineWidth..Caption

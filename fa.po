@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: SAS Planet\n"
-"POT-Creation-Date: 2026-11-25 21:40\n"
+"POT-Creation-Date: 2026-12-27 12:40\n"
 "PO-Revision-Date: 2024-12-10 00:23+0330\n"
 "Last-Translator: Yago <dmurias@hotmail.com>\n"
 "Language-Team: Barzin\n"
@@ -760,6 +760,10 @@ msgstr "آیا مطمئن هستید که می خواهید کاشی ها را �
 msgid "Are you sure you want to reset sensor?"
 msgstr "آیا مطمئن هستید که می خواهید سنسور را بازنشانی کنید؟"
 
+#. frGeoCalc..flwpnlAreaAlg..lblAreaAlg..Caption
+msgid "Area calculation algorithm:"
+msgstr ""
+
 #. frmSettings..PageControl1..tsView..grdpnlUI..pnlUILeft..pnlAreaFormat..lblAreaFormat..Caption
 msgid "Area representation"
 msgstr "نمایندگی منطقه"
@@ -1019,6 +1023,10 @@ msgstr "نقشه کاشی های ذخیره شده"
 msgid "Cache and Other"
 msgstr "کش و سایر موارد"
 
+#. frGeoCalc..chkUseCache..Caption
+msgid "Cache area and perimeter calculation results"
+msgstr ""
+
 #. Programmer's name for it: SAS_STR_CacheConvertionIsFinished
 msgid "Cache conversion is finished!"
 msgstr "تبدیل کش به پایان رسید!"
@@ -1049,6 +1057,11 @@ msgstr "کش فقط خواندنی است"
 #. frmMain..actlstMain..actShowCacheManager..Caption
 msgid "Cache Manager"
 msgstr "مدیر کش"
+
+#. frGeoCalc..flwpnlCacheSize..lblCacheMaxEntries..Caption
+#, fuzzy
+msgid "Cache size (entries):"
+msgstr "نقشه کاشی های ذخیره شده"
 
 #. frmMarkSystemConfigEdit..grpOptions..grdpnlOptions1..pnlCache..lblCacheSize..Caption
 msgid "Cache Size, Mb:"
@@ -1630,6 +1643,11 @@ msgstr ""
 msgid "Copy tiles from selection to folder"
 msgstr "کاشی ها را از انتخابی به پوشه دیگر کپی کنید"
 
+#. frDebugInfoPerformance..pnlBottom..btnCopyToClipboard..Caption
+#, fuzzy
+msgid "Copy to clipboard"
+msgstr "&در کلیپ بورد کپی کنید"
+
 #. frmMarksExplorer..tbpmnMarks..tbitmCopyAsText..Caption
 #, fuzzy
 msgid "Copy to Clipboard as Text"
@@ -1788,6 +1806,10 @@ msgstr "قطع داده ها به دلیل پیکربندی نادرست ذخی�
 #. frmMarkSystemConfigEdit..grpDBType..Caption
 msgid "Database type"
 msgstr "نوع پایگاه داده"
+
+#. frGeoCalc..rgDatum..Caption
+msgid "Datum"
+msgstr ""
 
 #, fuzzy
 msgid "Day Length"
@@ -2027,6 +2049,11 @@ msgstr "محاسبه فاصله"
 
 #. frmMain..actlstMain..actDistanceCalculation..Caption
 msgid "Distance Calculation"
+msgstr "محاسبه فاصله"
+
+#. frGeoCalc..flwpnlDistAlg..lblDistanceAlg..Caption
+#, fuzzy
+msgid "Distance calculation algorithm:"
 msgstr "محاسبه فاصله"
 
 #. frmSettings..PageControl1..tsView..grdpnlUI..pnlUILeft..pnlDistFormat..Label3..Caption
@@ -2492,6 +2519,14 @@ msgstr "در بارگیری از حافظه پنهان"
 msgid "Failed detect archive type from file name: %s"
 msgstr ""
 
+#, object-pascal-format
+msgid ""
+"Failed to load the GeographicLib library!\n"
+"The built-in algorithms will be used instead.\n"
+"\n"
+"%s"
+msgstr ""
+
 #. Programmer's name for it: rsFailedSessionSave
 #, fuzzy
 msgid "Failed to save session to file: "
@@ -2591,6 +2626,16 @@ msgstr "پر کردن:"
 msgid "Filter"
 msgstr "فیلتر کنید"
 
+#. frDebugInfoPerformance..pnlTop..chkFilterByClass..Caption
+#, fuzzy
+msgid "Filter by Class:"
+msgstr "مکان نشان ها را پنهان کنید"
+
+#. frDebugInfoPerformance..pmFiltering..pmiCountIsGreaterOrEqual..Caption
+#, fuzzy
+msgid "Filter by Count"
+msgstr "فیلتر کنید"
+
 #. frmMarksExplorerFilter..grpFilterByText..Caption
 msgid "Filter by placemark name and description"
 msgstr ""
@@ -2599,6 +2644,11 @@ msgstr ""
 #, fuzzy
 msgid "Filter by placemark type"
 msgstr "با علامت مکان انتخاب کنید"
+
+#. frDebugInfoPerformance..pmFiltering..pmiTotalIsGreaterOrEqual..Caption
+#, fuzzy
+msgid "Filter by Total"
+msgstr "فیلتر کنید"
 
 #. frElevationProfile..pmMain..mniFilterData..Caption
 #, fuzzy
@@ -2613,6 +2663,12 @@ msgstr "مکان نشان ها را پنهان کنید"
 #, object-pascal-format
 msgid "Filter: \"%s\" (%d)"
 msgstr "فیلتر: \"%s\" (%d)"
+
+#. frDebugInfoPerformance..pnlBottom..lblFiltering..Hint
+#. frDebugInfoPerformance..pnlBottom..lblFiltering..Caption
+#, fuzzy
+msgid "Filtering"
+msgstr "فیلتر کنید"
 
 #. Programmer's name for it: SAS_STR_Finished
 msgid "Finished"
@@ -2805,6 +2861,10 @@ msgstr "اسامی نقشه گشتاب"
 msgid "GenShtab Maps Boundaries"
 msgstr "مرزهای نقشه های GenShtab"
 
+#. frmSettings..PageControl1..tsGeoCalc..Caption
+msgid "Geo Calc"
+msgstr ""
+
 msgid "GeoCacher root folder:"
 msgstr "پوشه ریشه GeoCacher:"
 
@@ -2976,6 +3036,11 @@ msgstr "پنهان کردن همه مکان‌ها"
 #. frmMain..actlstMain..actConfigMarksHide..Caption
 msgid "Hide All Placemarks"
 msgstr "پنهان کردن همه مکان‌ها"
+
+#. frDebugInfoPerformance..pnlBottom..chkHideEmtyRows..Caption
+#, fuzzy
+msgid "Hide emty rows"
+msgstr "مکان نشان ها را پنهان کنید"
 
 #. frmFavoriteMapSetEditor..pnlMain..chkMergeLayers..Caption
 msgid "Hide non-selected layers"
@@ -3832,6 +3897,7 @@ msgstr ""
 msgid "My Marks"
 msgstr "نشانه های من"
 
+#. frDebugInfoPerformance..pmFiltering..pmiSortBy..pmiSortByName..Caption
 #. frFavoriteMapSetManager..pnlMapSets..lvMapSets......Caption
 #. frmMarkPictureConfig..pnlCaptions..lblName..Caption
 #. frmMarkCategoryEdit..pnlName..Label1..Caption
@@ -4904,6 +4970,11 @@ msgstr "امتیاز مورد نیاز یافت نشد!"
 msgid "Requires:"
 msgstr "نیاز دارد:"
 
+#. frDebugInfoPerformance..pnlBottom..btnReset..Caption
+#. frDebugInfoPerformance..pmFiltering..pmiCountReset..Caption
+#. frDebugInfoPerformance..pmFiltering..pmiCountReset..Hint
+#. frDebugInfoPerformance..pmFiltering..pmiTotalReset..Caption
+#. frDebugInfoPerformance..pmFiltering..pmiTotalReset..Hint
 #. frmMain..actlstMain..actResetVersion..Caption
 #. frmFavoriteMapSetEditor..pnlMain..grdpnlHotKey1..pnlZoom..btnResetHotKey..Hint
 #. frmMarksExplorerFilter..pnlBottomButtons..btnReset..Caption
@@ -4936,6 +5007,10 @@ msgstr "الگوریتم تغییر اندازه:"
 #. frmSettings..PageControl1..tsView..grdpnlUI..pnlUIRight..lblResize..Caption
 msgid "Resize Algorithm:"
 msgstr "الگوریتم تغییر اندازه:"
+
+#. frGeoCalc..chkFixSelfIntersections..Caption
+msgid "Resolve polygon self-intersections before area calculation"
+msgstr ""
 
 #. frmMain..actlstMain..actViewNotMinimized..Caption
 msgid "Restore"
@@ -5087,6 +5162,11 @@ msgstr "ذخیره اطلاعات بازیابی"
 
 #. frmRegionProcess..pnlBottomButtons..tbxtlbrOperations..tbtmSaveToFile..Hint
 msgid "Save selection info to file"
+msgstr "اطلاعات انتخاب را در فایل ذخیره کنید"
+
+#. frDebugInfoPerformance..pnlBottom..btnSaveToFile..Caption
+#, fuzzy
+msgid "Save to file ..."
 msgstr "اطلاعات انتخاب را در فایل ذخیره کنید"
 
 #. frmMarksExport..lblDest..Caption
@@ -5681,6 +5761,10 @@ msgstr "رنگ پس زمینه"
 
 #. Programmer's name for it: rsSolstice
 msgid "Solstice at"
+msgstr ""
+
+#. frDebugInfoPerformance..pmFiltering..pmiSortBy..Caption
+msgid "Sort by"
 msgstr ""
 
 #. frmCacheManager..pgcMain..tsConverter..grpSrc..Caption
@@ -6281,6 +6365,20 @@ msgstr "نوار ابزار"
 msgid "Tools"
 msgstr "نوار ابزار"
 
+#. frDebugInfoPerformance..pmFiltering..pmiSortBy..pmiSortByTotalAvg..Caption
+msgid "Total Average time"
+msgstr ""
+
+#. frDebugInfoPerformance..pmFiltering..pmiSortBy..pmiSortByTotalCount..Caption
+#, fuzzy
+msgid "Total Count"
+msgstr "مجموع"
+
+#. frDebugInfoPerformance..pmFiltering..pmiSortBy..pmiSortByTotalTime..Caption
+#, fuzzy
+msgid "Total Time"
+msgstr "مجموع"
+
 #. Programmer's name for it: SAS_STR_AllSaves
 msgid "Total to save:"
 msgstr "مجموع برای صرفه جویی:"
@@ -6335,6 +6433,19 @@ msgid "Turn the GPS module off"
 msgstr ""
 
 msgid "Turn the GPS module on"
+msgstr ""
+
+#. frDebugInfoPerformance..pmFiltering..pmiSortBy..pmiSortByUiAvg..Caption
+#, fuzzy
+msgid "UI Average time"
+msgstr "سرعت متوسط"
+
+#. frDebugInfoPerformance..pmFiltering..pmiSortBy..pmiSortByUICount..Caption
+msgid "UI Count"
+msgstr ""
+
+#. frDebugInfoPerformance..pmFiltering..pmiSortBy..pmiSortByUiTime..Caption
+msgid "UI Time"
 msgstr ""
 
 #. Programmer's name for it: SAS_ERR_NoMaps
@@ -6468,6 +6579,10 @@ msgstr "URL به Yandex.Maps"
 #. frmMain..actlstMain..actViewFillingMapMarkGradient..Caption
 msgid "Use Age Gradient"
 msgstr "از گرادیان سنی استفاده کنید"
+
+#. frGeoCalc..rgDatum....Items.Strings
+msgid "Use datum of the current map"
+msgstr ""
 
 #. Programmer's name for it: rsUseDeleted
 msgid "Use Deleted: Object is not exists!"
@@ -6633,6 +6748,11 @@ msgstr ""
 
 msgid "WGS 84 / UTM (6 degree zones)"
 msgstr ""
+
+#. frGeoCalc..rgDatum....Items.Strings
+#, fuzzy
+msgid "WGS84 (default)"
+msgstr "به طور پیش فرض"
 
 #. frMarksGeneralOptions..grpLine..flwpnlPath..lblLineWidth..Caption
 #. frMarksGeneralOptions..grpPoly..flwpnlPlygonLine..lblPolyLineWidth..Caption

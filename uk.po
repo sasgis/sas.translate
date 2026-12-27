@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: SAS.Planet\n"
-"POT-Creation-Date: 2026-11-25 21:40\n"
+"POT-Creation-Date: 2026-12-27 12:40\n"
 "PO-Revision-Date: 2018-10-21 22:01+0300\n"
 "Last-Translator: zed <starmen@tut.by>\n"
 "Language-Team: \n"
@@ -752,6 +752,10 @@ msgstr "Ви дійсно хочете видалити тайли вибран�
 msgid "Are you sure you want to reset sensor?"
 msgstr "Ви дійсно хочете скинути датчик?"
 
+#. frGeoCalc..flwpnlAreaAlg..lblAreaAlg..Caption
+msgid "Area calculation algorithm:"
+msgstr ""
+
 #. frmSettings..PageControl1..tsView..grdpnlUI..pnlUILeft..pnlAreaFormat..lblAreaFormat..Caption
 msgid "Area representation"
 msgstr "Формат відображення площи"
@@ -1012,6 +1016,10 @@ msgstr "Карта заповнення"
 msgid "Cache and Other"
 msgstr "Кеш і тп"
 
+#. frGeoCalc..chkUseCache..Caption
+msgid "Cache area and perimeter calculation results"
+msgstr ""
+
 #. Programmer's name for it: SAS_STR_CacheConvertionIsFinished
 msgid "Cache conversion is finished!"
 msgstr "Конвертацію кешу завершено!"
@@ -1042,6 +1050,11 @@ msgstr "Кеш тільки для читання"
 #. frmMain..actlstMain..actShowCacheManager..Caption
 msgid "Cache Manager"
 msgstr "Керування кешем"
+
+#. frGeoCalc..flwpnlCacheSize..lblCacheMaxEntries..Caption
+#, fuzzy
+msgid "Cache size (entries):"
+msgstr "Карта заповнення"
 
 #. frmMarkSystemConfigEdit..grpOptions..grdpnlOptions1..pnlCache..lblCacheSize..Caption
 msgid "Cache Size, Mb:"
@@ -1615,6 +1628,11 @@ msgstr ""
 msgid "Copy tiles from selection to folder"
 msgstr "Копіювати тайли з виділення в папку"
 
+#. frDebugInfoPerformance..pnlBottom..btnCopyToClipboard..Caption
+#, fuzzy
+msgid "Copy to clipboard"
+msgstr "Копіювати у буфер обміну"
+
 #. frmMarksExplorer..tbpmnMarks..tbitmCopyAsText..Caption
 #, fuzzy
 msgid "Copy to Clipboard as Text"
@@ -1777,6 +1795,10 @@ msgstr ""
 #. frmMarkSystemConfigEdit..grpDBType..Caption
 msgid "Database type"
 msgstr "Тип бази"
+
+#. frGeoCalc..rgDatum..Caption
+msgid "Datum"
+msgstr ""
 
 #, fuzzy
 msgid "Day Length"
@@ -2014,6 +2036,11 @@ msgstr "Виміряти  відстань"
 #. frmMain..actlstMain..actDistanceCalculation..Caption
 msgid "Distance Calculation"
 msgstr "Виміряти відстань"
+
+#. frGeoCalc..flwpnlDistAlg..lblDistanceAlg..Caption
+#, fuzzy
+msgid "Distance calculation algorithm:"
+msgstr "Виміряти  відстань"
 
 #. frmSettings..PageControl1..tsView..grdpnlUI..pnlUILeft..pnlDistFormat..Label3..Caption
 msgid "Distance representation"
@@ -2475,6 +2502,14 @@ msgstr "При завантаженні з кешу"
 msgid "Failed detect archive type from file name: %s"
 msgstr ""
 
+#, object-pascal-format
+msgid ""
+"Failed to load the GeographicLib library!\n"
+"The built-in algorithms will be used instead.\n"
+"\n"
+"%s"
+msgstr ""
+
 #. Programmer's name for it: rsFailedSessionSave
 #, fuzzy
 msgid "Failed to save session to file: "
@@ -2574,6 +2609,16 @@ msgstr "Заповнення:"
 msgid "Filter"
 msgstr "Фільтр"
 
+#. frDebugInfoPerformance..pnlTop..chkFilterByClass..Caption
+#, fuzzy
+msgid "Filter by Class:"
+msgstr "Не показувати позначки"
+
+#. frDebugInfoPerformance..pmFiltering..pmiCountIsGreaterOrEqual..Caption
+#, fuzzy
+msgid "Filter by Count"
+msgstr "Фільтр"
+
 #. frmMarksExplorerFilter..grpFilterByText..Caption
 msgid "Filter by placemark name and description"
 msgstr ""
@@ -2582,6 +2627,11 @@ msgstr ""
 #, fuzzy
 msgid "Filter by placemark type"
 msgstr "Обрати за позначкою"
+
+#. frDebugInfoPerformance..pmFiltering..pmiTotalIsGreaterOrEqual..Caption
+#, fuzzy
+msgid "Filter by Total"
+msgstr "Фільтр"
 
 #. frElevationProfile..pmMain..mniFilterData..Caption
 #, fuzzy
@@ -2596,6 +2646,12 @@ msgstr "Не показувати позначки"
 #, object-pascal-format
 msgid "Filter: \"%s\" (%d)"
 msgstr "Фільтр: \"%s\" (%d)"
+
+#. frDebugInfoPerformance..pnlBottom..lblFiltering..Hint
+#. frDebugInfoPerformance..pnlBottom..lblFiltering..Caption
+#, fuzzy
+msgid "Filtering"
+msgstr "Фільтр"
 
 #. Programmer's name for it: SAS_STR_Finished
 msgid "Finished"
@@ -2787,6 +2843,10 @@ msgstr "Підписи назви листів"
 msgid "GenShtab Maps Boundaries"
 msgstr "Показувати бланковку карт ГШ"
 
+#. frmSettings..PageControl1..tsGeoCalc..Caption
+msgid "Geo Calc"
+msgstr ""
+
 msgid "GeoCacher root folder:"
 msgstr "Шлях до кешу GeoCacher"
 
@@ -2958,6 +3018,11 @@ msgstr "Приховати всі позначки"
 #. frmMain..actlstMain..actConfigMarksHide..Caption
 msgid "Hide All Placemarks"
 msgstr "Приховати всі позначки"
+
+#. frDebugInfoPerformance..pnlBottom..chkHideEmtyRows..Caption
+#, fuzzy
+msgid "Hide emty rows"
+msgstr "Не показувати позначки"
 
 #. frmFavoriteMapSetEditor..pnlMain..chkMergeLayers..Caption
 msgid "Hide non-selected layers"
@@ -3815,6 +3880,7 @@ msgstr "Шлях до компілятора MPC не вказано або вк
 msgid "My Marks"
 msgstr "Мої позначки"
 
+#. frDebugInfoPerformance..pmFiltering..pmiSortBy..pmiSortByName..Caption
 #. frFavoriteMapSetManager..pnlMapSets..lvMapSets......Caption
 #. frmMarkPictureConfig..pnlCaptions..lblName..Caption
 #. frmMarkCategoryEdit..pnlName..Label1..Caption
@@ -4885,6 +4951,11 @@ msgstr "Відсутній потрібний набір точок!"
 msgid "Requires:"
 msgstr "Залежності:"
 
+#. frDebugInfoPerformance..pnlBottom..btnReset..Caption
+#. frDebugInfoPerformance..pmFiltering..pmiCountReset..Caption
+#. frDebugInfoPerformance..pmFiltering..pmiCountReset..Hint
+#. frDebugInfoPerformance..pmFiltering..pmiTotalReset..Caption
+#. frDebugInfoPerformance..pmFiltering..pmiTotalReset..Hint
 #. frmMain..actlstMain..actResetVersion..Caption
 #. frmFavoriteMapSetEditor..pnlMain..grdpnlHotKey1..pnlZoom..btnResetHotKey..Hint
 #. frmMarksExplorerFilter..pnlBottomButtons..btnReset..Caption
@@ -4917,6 +4988,10 @@ msgstr "Алгоритм:"
 #. frmSettings..PageControl1..tsView..grdpnlUI..pnlUIRight..lblResize..Caption
 msgid "Resize Algorithm:"
 msgstr "Алгоритм розтягування зображень:"
+
+#. frGeoCalc..chkFixSelfIntersections..Caption
+msgid "Resolve polygon self-intersections before area calculation"
+msgstr ""
 
 #. frmMain..actlstMain..actViewNotMinimized..Caption
 msgid "Restore"
@@ -5069,6 +5144,11 @@ msgstr "Зберігати інформацію для відновлення"
 
 #. frmRegionProcess..pnlBottomButtons..tbxtlbrOperations..tbtmSaveToFile..Hint
 msgid "Save selection info to file"
+msgstr "Зберегти  виділення у файл"
+
+#. frDebugInfoPerformance..pnlBottom..btnSaveToFile..Caption
+#, fuzzy
+msgid "Save to file ..."
 msgstr "Зберегти  виділення у файл"
 
 #. frmMarksExport..lblDest..Caption
@@ -5665,6 +5745,11 @@ msgstr "Колір тла"
 #. Programmer's name for it: rsSolstice
 msgid "Solstice at"
 msgstr "Сонцестояння в"
+
+#. frDebugInfoPerformance..pmFiltering..pmiSortBy..Caption
+#, fuzzy
+msgid "Sort by"
+msgstr " Сховище "
 
 #. frmCacheManager..pgcMain..tsConverter..grpSrc..Caption
 msgid "Source Cache"
@@ -6270,6 +6355,20 @@ msgstr "Панелі"
 msgid "Tools"
 msgstr "Панелі"
 
+#. frDebugInfoPerformance..pmFiltering..pmiSortBy..pmiSortByTotalAvg..Caption
+msgid "Total Average time"
+msgstr ""
+
+#. frDebugInfoPerformance..pmFiltering..pmiSortBy..pmiSortByTotalCount..Caption
+#, fuzzy
+msgid "Total Count"
+msgstr "Всього"
+
+#. frDebugInfoPerformance..pmFiltering..pmiSortBy..pmiSortByTotalTime..Caption
+#, fuzzy
+msgid "Total Time"
+msgstr "Всього"
+
 #. Programmer's name for it: SAS_STR_AllSaves
 msgid "Total to save:"
 msgstr "Всього зберегти:"
@@ -6325,6 +6424,20 @@ msgstr ""
 
 msgid "Turn the GPS module on"
 msgstr ""
+
+#. frDebugInfoPerformance..pmFiltering..pmiSortBy..pmiSortByUiAvg..Caption
+#, fuzzy
+msgid "UI Average time"
+msgstr "Середня швидкість"
+
+#. frDebugInfoPerformance..pmFiltering..pmiSortBy..pmiSortByUICount..Caption
+msgid "UI Count"
+msgstr ""
+
+#. frDebugInfoPerformance..pmFiltering..pmiSortBy..pmiSortByUiTime..Caption
+#, fuzzy
+msgid "UI Time"
+msgstr "Час"
 
 #. Programmer's name for it: SAS_ERR_NoMaps
 msgid "Unable to load map(s)! Aborting..."
@@ -6457,6 +6570,10 @@ msgstr "Посилання на Яндекс.Карти"
 #. frmMain..actlstMain..actViewFillingMapMarkGradient..Caption
 msgid "Use Age Gradient"
 msgstr "Використовувати градієнт за часом"
+
+#. frGeoCalc..rgDatum....Items.Strings
+msgid "Use datum of the current map"
+msgstr ""
 
 #. Programmer's name for it: rsUseDeleted
 msgid "Use Deleted: Object is not exists!"
@@ -6622,6 +6739,10 @@ msgstr ""
 
 msgid "WGS 84 / UTM (6 degree zones)"
 msgstr ""
+
+#. frGeoCalc..rgDatum....Items.Strings
+msgid "WGS84 (default)"
+msgstr "WGS84 (за замовчуванням)"
 
 #. frMarksGeneralOptions..grpLine..flwpnlPath..lblLineWidth..Caption
 #. frMarksGeneralOptions..grpPoly..flwpnlPlygonLine..lblPolyLineWidth..Caption
@@ -7327,9 +7448,6 @@ msgstr "Z-Сортування:"
 
 #~ msgid "SK42 (Gauss-Kruger)"
 #~ msgstr "СК-42 (Гаусс-Крюгер)"
-
-#~ msgid "WGS84 (default)"
-#~ msgstr "WGS84 (за замовчуванням)"
 
 #~ msgid "Full screen (F11)"
 #~ msgstr "На весь екран (F11)"

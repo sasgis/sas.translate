@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: SAS.Planet\n"
-"POT-Creation-Date: 2026-11-25 21:40\n"
-"PO-Revision-Date: 2026-11-25 22:30+0300\n"
+"POT-Creation-Date: 2026-12-27 12:40\n"
+"PO-Revision-Date: 2026-12-27 12:53+0300\n"
 "Last-Translator: zed <starmen141@gmail.com>\n"
 "Language-Team: \n"
 "Language: ru\n"
@@ -728,6 +728,10 @@ msgstr "Вы действительно хотите удалить тайлы �
 msgid "Are you sure you want to reset sensor?"
 msgstr "Вы действительно хотите сбросить показания датчика?"
 
+#. frGeoCalc..flwpnlAreaAlg..lblAreaAlg..Caption
+msgid "Area calculation algorithm:"
+msgstr "Алгоритм расчёта площади:"
+
 #. frmSettings..PageControl1..tsView..grdpnlUI..pnlUILeft..pnlAreaFormat..lblAreaFormat..Caption
 msgid "Area representation"
 msgstr "Формат отображения площади"
@@ -980,6 +984,10 @@ msgstr "Возможности кэша"
 msgid "Cache and Other"
 msgstr "Кэш и прочее"
 
+#. frGeoCalc..chkUseCache..Caption
+msgid "Cache area and perimeter calculation results"
+msgstr "Кэшировать результаты расчёта площади и периметра"
+
 #. Programmer's name for it: SAS_STR_CacheConvertionIsFinished
 msgid "Cache conversion is finished!"
 msgstr "Конвертация кэша завершена!"
@@ -1010,6 +1018,10 @@ msgstr "Кэш только для чтения"
 #. frmMain..actlstMain..actShowCacheManager..Caption
 msgid "Cache Manager"
 msgstr "Управление кэшем"
+
+#. frGeoCalc..flwpnlCacheSize..lblCacheMaxEntries..Caption
+msgid "Cache size (entries):"
+msgstr "Размер кэша (записей):"
 
 #. frmMarkSystemConfigEdit..grpOptions..grdpnlOptions1..pnlCache..lblCacheSize..Caption
 msgid "Cache Size, Mb:"
@@ -1565,6 +1577,11 @@ msgstr "Если возможно, копировать JPEG тайлы напр
 msgid "Copy tiles from selection to folder"
 msgstr "Копировать тайлы из выделенной области в папку"
 
+#. frDebugInfoPerformance..pnlBottom..btnCopyToClipboard..Caption
+#, fuzzy
+msgid "Copy to clipboard"
+msgstr "Копировать в буфер обмена"
+
 #. frmMarksExplorer..tbpmnMarks..tbitmCopyAsText..Caption
 msgid "Copy to Clipboard as Text"
 msgstr "Копировать как текст в буфер обмена"
@@ -1723,6 +1740,10 @@ msgstr ""
 #. frmMarkSystemConfigEdit..grpDBType..Caption
 msgid "Database type"
 msgstr "Тип базы"
+
+#. frGeoCalc..rgDatum..Caption
+msgid "Datum"
+msgstr "Датум"
 
 msgid "Day Length"
 msgstr "Долгота дня"
@@ -1958,6 +1979,10 @@ msgstr "Измерить расстояние"
 #. frmMain..actlstMain..actDistanceCalculation..Caption
 msgid "Distance Calculation"
 msgstr "Измерить расстояние"
+
+#. frGeoCalc..flwpnlDistAlg..lblDistanceAlg..Caption
+msgid "Distance calculation algorithm:"
+msgstr "Алгоритм расчёта расстояния:"
 
 #. frmSettings..PageControl1..tsView..grdpnlUI..pnlUILeft..pnlDistFormat..Label3..Caption
 msgid "Distance representation"
@@ -2408,6 +2433,18 @@ msgstr "Извлекать тайлы из кэша"
 msgid "Failed detect archive type from file name: %s"
 msgstr "Не удаётся определить тип архива для файла: %s"
 
+#, object-pascal-format
+msgid ""
+"Failed to load the GeographicLib library!\n"
+"The built-in algorithms will be used instead.\n"
+"\n"
+"%s"
+msgstr ""
+"Не удалось загрузить библиотеку GeographicLib!\n"
+"Вместо неё будут использоваться встроенные алгоритмы.\n"
+"\n"
+"%s"
+
 #. Programmer's name for it: rsFailedSessionSave
 msgid "Failed to save session to file: "
 msgstr "Ошибка при сохранении сессии в файл: "
@@ -2503,6 +2540,16 @@ msgstr "Заполнение:"
 msgid "Filter"
 msgstr "Фильтр"
 
+#. frDebugInfoPerformance..pnlTop..chkFilterByClass..Caption
+#, fuzzy
+msgid "Filter by Class:"
+msgstr "Фильтровать метки"
+
+#. frDebugInfoPerformance..pmFiltering..pmiCountIsGreaterOrEqual..Caption
+#, fuzzy
+msgid "Filter by Count"
+msgstr "Фильтровать данные"
+
 #. frmMarksExplorerFilter..grpFilterByText..Caption
 msgid "Filter by placemark name and description"
 msgstr "Фильтр по имени и описанию метки"
@@ -2510,6 +2557,11 @@ msgstr "Фильтр по имени и описанию метки"
 #. frmMarksExplorerFilter..grpFilterByType..Caption
 msgid "Filter by placemark type"
 msgstr "Фильтр по типу метки"
+
+#. frDebugInfoPerformance..pmFiltering..pmiTotalIsGreaterOrEqual..Caption
+#, fuzzy
+msgid "Filter by Total"
+msgstr "Фильтровать данные"
 
 #. frElevationProfile..pmMain..mniFilterData..Caption
 msgid "Filter Data"
@@ -2522,6 +2574,12 @@ msgstr "Фильтровать метки"
 #, object-pascal-format
 msgid "Filter: \"%s\" (%d)"
 msgstr "Фильтр: \"%s\" (%d)"
+
+#. frDebugInfoPerformance..pnlBottom..lblFiltering..Hint
+#. frDebugInfoPerformance..pnlBottom..lblFiltering..Caption
+#, fuzzy
+msgid "Filtering"
+msgstr "Фильтр"
 
 #. Programmer's name for it: SAS_STR_Finished
 msgid "Finished"
@@ -2707,6 +2765,10 @@ msgstr "Отображать названия листов"
 msgid "GenShtab Maps Boundaries"
 msgstr "Отображать бланковку карт ГШ"
 
+#. frmSettings..PageControl1..tsGeoCalc..Caption
+msgid "Geo Calc"
+msgstr "ГеоКальк."
+
 msgid "GeoCacher root folder:"
 msgstr "Путь к кэшу GeoCacher:"
 
@@ -2868,6 +2930,11 @@ msgstr "Скрыть все метки"
 #. frmMain..actlstMain..actConfigMarksHide..Caption
 msgid "Hide All Placemarks"
 msgstr "Скрыть все метки"
+
+#. frDebugInfoPerformance..pnlBottom..chkHideEmtyRows..Caption
+#, fuzzy
+msgid "Hide emty rows"
+msgstr "Не показывать метки"
 
 #. frmFavoriteMapSetEditor..pnlMain..chkMergeLayers..Caption
 msgid "Hide non-selected layers"
@@ -3700,6 +3767,7 @@ msgstr "Путь до компилятора MPC не задан или зада
 msgid "My Marks"
 msgstr "Мои метки"
 
+#. frDebugInfoPerformance..pmFiltering..pmiSortBy..pmiSortByName..Caption
 #. frFavoriteMapSetManager..pnlMapSets..lvMapSets......Caption
 #. frmMarkPictureConfig..pnlCaptions..lblName..Caption
 #. frmMarkCategoryEdit..pnlName..Label1..Caption
@@ -4726,6 +4794,11 @@ msgstr "Необходимый набор точек отсутствует!"
 msgid "Requires:"
 msgstr "Зависимости:"
 
+#. frDebugInfoPerformance..pnlBottom..btnReset..Caption
+#. frDebugInfoPerformance..pmFiltering..pmiCountReset..Caption
+#. frDebugInfoPerformance..pmFiltering..pmiCountReset..Hint
+#. frDebugInfoPerformance..pmFiltering..pmiTotalReset..Caption
+#. frDebugInfoPerformance..pmFiltering..pmiTotalReset..Hint
 #. frmMain..actlstMain..actResetVersion..Caption
 #. frmFavoriteMapSetEditor..pnlMain..grdpnlHotKey1..pnlZoom..btnResetHotKey..Hint
 #. frmMarksExplorerFilter..pnlBottomButtons..btnReset..Caption
@@ -4755,6 +4828,10 @@ msgstr "Алгоритм:"
 #. frmSettings..PageControl1..tsView..grdpnlUI..pnlUIRight..lblResize..Caption
 msgid "Resize Algorithm:"
 msgstr "Алгоритм растягивания изображений:"
+
+#. frGeoCalc..chkFixSelfIntersections..Caption
+msgid "Resolve polygon self-intersections before area calculation"
+msgstr "Устранять самопересечения полигонов перед расчётом площади"
 
 #. frmMain..actlstMain..actViewNotMinimized..Caption
 msgid "Restore"
@@ -4906,6 +4983,11 @@ msgstr "Записывать информацию для восстановле�
 #. frmRegionProcess..pnlBottomButtons..tbxtlbrOperations..tbtmSaveToFile..Hint
 msgid "Save selection info to file"
 msgstr "Сохранить информацию о выделенной области в файл"
+
+#. frDebugInfoPerformance..pnlBottom..btnSaveToFile..Caption
+#, fuzzy
+msgid "Save to file ..."
+msgstr "Сессия сохранена в файл: "
 
 #. frmMarksExport..lblDest..Caption
 #. frMapCombine..pnlTargetFile..lblTargetFile..Caption
@@ -5474,6 +5556,11 @@ msgstr "Сплошной фон"
 #. Programmer's name for it: rsSolstice
 msgid "Solstice at"
 msgstr "Солнцестояние в"
+
+#. frDebugInfoPerformance..pmFiltering..pmiSortBy..Caption
+#, fuzzy
+msgid "Sort by"
+msgstr " Сортировка "
 
 #. frmCacheManager..pgcMain..tsConverter..grpSrc..Caption
 msgid "Source Cache"
@@ -6071,6 +6158,20 @@ msgstr "Панели"
 msgid "Tools"
 msgstr "Инструменты"
 
+#. frDebugInfoPerformance..pmFiltering..pmiSortBy..pmiSortByTotalAvg..Caption
+msgid "Total Average time"
+msgstr ""
+
+#. frDebugInfoPerformance..pmFiltering..pmiSortBy..pmiSortByTotalCount..Caption
+#, fuzzy
+msgid "Total Count"
+msgstr "Всего: %s"
+
+#. frDebugInfoPerformance..pmFiltering..pmiSortBy..pmiSortByTotalTime..Caption
+#, fuzzy
+msgid "Total Time"
+msgstr "Всего: %s"
+
 #. Programmer's name for it: SAS_STR_AllSaves
 msgid "Total to save:"
 msgstr "Всего сохранить:"
@@ -6124,6 +6225,20 @@ msgstr "Отключить GPS приёмник"
 
 msgid "Turn the GPS module on"
 msgstr "Включить GPS приёмник"
+
+#. frDebugInfoPerformance..pmFiltering..pmiSortBy..pmiSortByUiAvg..Caption
+#, fuzzy
+msgid "UI Average time"
+msgstr "Средний уклон"
+
+#. frDebugInfoPerformance..pmFiltering..pmiSortBy..pmiSortByUICount..Caption
+msgid "UI Count"
+msgstr ""
+
+#. frDebugInfoPerformance..pmFiltering..pmiSortBy..pmiSortByUiTime..Caption
+#, fuzzy
+msgid "UI Time"
+msgstr "Над горизонтом"
 
 #. Programmer's name for it: SAS_ERR_NoMaps
 msgid "Unable to load map(s)! Aborting..."
@@ -6249,6 +6364,10 @@ msgstr "Ссылку для просмотра в Яндекс Картах"
 #. frmMain..actlstMain..actViewFillingMapMarkGradient..Caption
 msgid "Use Age Gradient"
 msgstr "Существующие с градиентом"
+
+#. frGeoCalc..rgDatum....Items.Strings
+msgid "Use datum of the current map"
+msgstr "Использовать датум текущей карты"
 
 #. Programmer's name for it: rsUseDeleted
 msgid "Use Deleted: Object is not exists!"
@@ -6406,6 +6525,10 @@ msgstr "WGS 84 / Географические"
 
 msgid "WGS 84 / UTM (6 degree zones)"
 msgstr "WGS 84 / UTM (6 гр. зоны)"
+
+#. frGeoCalc..rgDatum....Items.Strings
+msgid "WGS84 (default)"
+msgstr "WGS84 (по умолчанию)"
 
 #. frMarksGeneralOptions..grpLine..flwpnlPath..lblLineWidth..Caption
 #. frMarksGeneralOptions..grpPoly..flwpnlPlygonLine..lblPolyLineWidth..Caption

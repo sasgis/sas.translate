@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
-"POT-Creation-Date: 2026-11-25 21:40\n"
+"POT-Creation-Date: 2026-12-27 12:40\n"
 "PO-Revision-Date: 2016-06-09 10:40-0300\n"
 "Last-Translator: Yago <dmurias@hotmail.com>\n"
 "Language-Team: \n"
@@ -764,6 +764,10 @@ msgstr "¿Está seguro de querer borrar los mosaicos de la región seleccionada?
 msgid "Are you sure you want to reset sensor?"
 msgstr "¿Está seguro de querer inicializar el sensor?"
 
+#. frGeoCalc..flwpnlAreaAlg..lblAreaAlg..Caption
+msgid "Area calculation algorithm:"
+msgstr ""
+
 #. frmSettings..PageControl1..tsView..grdpnlUI..pnlUILeft..pnlAreaFormat..lblAreaFormat..Caption
 msgid "Area representation"
 msgstr "Representación de Área"
@@ -1025,6 +1029,10 @@ msgstr "Mapa mosaicos en caché"
 msgid "Cache and Other"
 msgstr "Caché y Otros"
 
+#. frGeoCalc..chkUseCache..Caption
+msgid "Cache area and perimeter calculation results"
+msgstr ""
+
 #. Programmer's name for it: SAS_STR_CacheConvertionIsFinished
 msgid "Cache conversion is finished!"
 msgstr "¡Conversión de Caché terminada!"
@@ -1055,6 +1063,11 @@ msgstr "Caché es de sólo lectura"
 #. frmMain..actlstMain..actShowCacheManager..Caption
 msgid "Cache Manager"
 msgstr "Administrador de Cachés"
+
+#. frGeoCalc..flwpnlCacheSize..lblCacheMaxEntries..Caption
+#, fuzzy
+msgid "Cache size (entries):"
+msgstr "Mapa mosaicos en caché"
 
 #. frmMarkSystemConfigEdit..grpOptions..grdpnlOptions1..pnlCache..lblCacheSize..Caption
 msgid "Cache Size, Mb:"
@@ -1636,6 +1649,11 @@ msgstr ""
 msgid "Copy tiles from selection to folder"
 msgstr "Copiar mosaicos seleccionados a carpeta"
 
+#. frDebugInfoPerformance..pnlBottom..btnCopyToClipboard..Caption
+#, fuzzy
+msgid "Copy to clipboard"
+msgstr "&Copiar al Portapapeles"
+
 #. frmMarksExplorer..tbpmnMarks..tbitmCopyAsText..Caption
 #, fuzzy
 msgid "Copy to Clipboard as Text"
@@ -1796,6 +1814,10 @@ msgstr "Truncación de datos debido archivo de mosaicos mal configurado"
 #. frmMarkSystemConfigEdit..grpDBType..Caption
 msgid "Database type"
 msgstr "Tipo de Database"
+
+#. frGeoCalc..rgDatum..Caption
+msgid "Datum"
+msgstr ""
 
 #, fuzzy
 msgid "Day Length"
@@ -2035,6 +2057,11 @@ msgstr "Medir Distancia"
 
 #. frmMain..actlstMain..actDistanceCalculation..Caption
 msgid "Distance Calculation"
+msgstr "Medir Distancia"
+
+#. frGeoCalc..flwpnlDistAlg..lblDistanceAlg..Caption
+#, fuzzy
+msgid "Distance calculation algorithm:"
 msgstr "Medir Distancia"
 
 #. frmSettings..PageControl1..tsView..grdpnlUI..pnlUILeft..pnlDistFormat..Label3..Caption
@@ -2500,6 +2527,14 @@ msgstr "Cargando del caché"
 msgid "Failed detect archive type from file name: %s"
 msgstr ""
 
+#, object-pascal-format
+msgid ""
+"Failed to load the GeographicLib library!\n"
+"The built-in algorithms will be used instead.\n"
+"\n"
+"%s"
+msgstr ""
+
 #. Programmer's name for it: rsFailedSessionSave
 #, fuzzy
 msgid "Failed to save session to file: "
@@ -2599,6 +2634,16 @@ msgstr "Llenar:"
 msgid "Filter"
 msgstr "Filtro"
 
+#. frDebugInfoPerformance..pnlTop..chkFilterByClass..Caption
+#, fuzzy
+msgid "Filter by Class:"
+msgstr "Ocultar Posiciones"
+
+#. frDebugInfoPerformance..pmFiltering..pmiCountIsGreaterOrEqual..Caption
+#, fuzzy
+msgid "Filter by Count"
+msgstr "Filtro"
+
 #. frmMarksExplorerFilter..grpFilterByText..Caption
 msgid "Filter by placemark name and description"
 msgstr ""
@@ -2607,6 +2652,11 @@ msgstr ""
 #, fuzzy
 msgid "Filter by placemark type"
 msgstr "Selección por Marca"
+
+#. frDebugInfoPerformance..pmFiltering..pmiTotalIsGreaterOrEqual..Caption
+#, fuzzy
+msgid "Filter by Total"
+msgstr "Filtro"
 
 #. frElevationProfile..pmMain..mniFilterData..Caption
 #, fuzzy
@@ -2621,6 +2671,12 @@ msgstr "Ocultar Posiciones"
 #, object-pascal-format
 msgid "Filter: \"%s\" (%d)"
 msgstr "Filtrar: \"%s\" (%d)"
+
+#. frDebugInfoPerformance..pnlBottom..lblFiltering..Hint
+#. frDebugInfoPerformance..pnlBottom..lblFiltering..Caption
+#, fuzzy
+msgid "Filtering"
+msgstr "Filtro"
 
 #. Programmer's name for it: SAS_STR_Finished
 msgid "Finished"
@@ -2814,6 +2870,10 @@ msgstr "Nombres Mapa Genshtab"
 msgid "GenShtab Maps Boundaries"
 msgstr "Contornos de mapas GenShtab"
 
+#. frmSettings..PageControl1..tsGeoCalc..Caption
+msgid "Geo Calc"
+msgstr ""
+
 msgid "GeoCacher root folder:"
 msgstr "Carpeta raiz GeoCacher:"
 
@@ -2986,6 +3046,11 @@ msgstr "Ocultar todas las Marcas"
 #. frmMain..actlstMain..actConfigMarksHide..Caption
 msgid "Hide All Placemarks"
 msgstr "Ocultar todas las Marcas"
+
+#. frDebugInfoPerformance..pnlBottom..chkHideEmtyRows..Caption
+#, fuzzy
+msgid "Hide emty rows"
+msgstr "Ocultar Posiciones"
 
 #. frmFavoriteMapSetEditor..pnlMain..chkMergeLayers..Caption
 msgid "Hide non-selected layers"
@@ -3849,6 +3914,7 @@ msgstr ""
 msgid "My Marks"
 msgstr "Mis Marcas"
 
+#. frDebugInfoPerformance..pmFiltering..pmiSortBy..pmiSortByName..Caption
 #. frFavoriteMapSetManager..pnlMapSets..lvMapSets......Caption
 #. frmMarkPictureConfig..pnlCaptions..lblName..Caption
 #. frmMarkCategoryEdit..pnlName..Label1..Caption
@@ -4927,6 +4993,11 @@ msgstr "¡El conjunto de puntos requerido no se encuentra!"
 msgid "Requires:"
 msgstr "Se requiere:"
 
+#. frDebugInfoPerformance..pnlBottom..btnReset..Caption
+#. frDebugInfoPerformance..pmFiltering..pmiCountReset..Caption
+#. frDebugInfoPerformance..pmFiltering..pmiCountReset..Hint
+#. frDebugInfoPerformance..pmFiltering..pmiTotalReset..Caption
+#. frDebugInfoPerformance..pmFiltering..pmiTotalReset..Hint
 #. frmMain..actlstMain..actResetVersion..Caption
 #. frmFavoriteMapSetEditor..pnlMain..grdpnlHotKey1..pnlZoom..btnResetHotKey..Hint
 #. frmMarksExplorerFilter..pnlBottomButtons..btnReset..Caption
@@ -4959,6 +5030,10 @@ msgstr "Algoritmo a utilizar:"
 #. frmSettings..PageControl1..tsView..grdpnlUI..pnlUIRight..lblResize..Caption
 msgid "Resize Algorithm:"
 msgstr "Algoritmo por defecto:"
+
+#. frGeoCalc..chkFixSelfIntersections..Caption
+msgid "Resolve polygon self-intersections before area calculation"
+msgstr ""
 
 #. frmMain..actlstMain..actViewNotMinimized..Caption
 msgid "Restore"
@@ -5112,6 +5187,11 @@ msgstr "Guardar información de recuperación"
 
 #. frmRegionProcess..pnlBottomButtons..tbxtlbrOperations..tbtmSaveToFile..Hint
 msgid "Save selection info to file"
+msgstr "Guardar info de seleccion al archivo"
+
+#. frDebugInfoPerformance..pnlBottom..btnSaveToFile..Caption
+#, fuzzy
+msgid "Save to file ..."
 msgstr "Guardar info de seleccion al archivo"
 
 #. frmMarksExport..lblDest..Caption
@@ -5710,6 +5790,11 @@ msgstr "Color de fondo"
 #. Programmer's name for it: rsSolstice
 msgid "Solstice at"
 msgstr ""
+
+#. frDebugInfoPerformance..pmFiltering..pmiSortBy..Caption
+#, fuzzy
+msgid "Sort by"
+msgstr "Almacenamiento"
 
 #. frmCacheManager..pgcMain..tsConverter..grpSrc..Caption
 msgid "Source Cache"
@@ -6318,6 +6403,20 @@ msgstr "Barra de Herramientas"
 msgid "Tools"
 msgstr "Barra de Herramientas"
 
+#. frDebugInfoPerformance..pmFiltering..pmiSortBy..pmiSortByTotalAvg..Caption
+msgid "Total Average time"
+msgstr ""
+
+#. frDebugInfoPerformance..pmFiltering..pmiSortBy..pmiSortByTotalCount..Caption
+#, fuzzy
+msgid "Total Count"
+msgstr "Total"
+
+#. frDebugInfoPerformance..pmFiltering..pmiSortBy..pmiSortByTotalTime..Caption
+#, fuzzy
+msgid "Total Time"
+msgstr "Total"
+
 #. Programmer's name for it: SAS_STR_AllSaves
 msgid "Total to save:"
 msgstr "Total a guardar:"
@@ -6373,6 +6472,20 @@ msgstr ""
 
 msgid "Turn the GPS module on"
 msgstr ""
+
+#. frDebugInfoPerformance..pmFiltering..pmiSortBy..pmiSortByUiAvg..Caption
+#, fuzzy
+msgid "UI Average time"
+msgstr "Velocidad promedio"
+
+#. frDebugInfoPerformance..pmFiltering..pmiSortBy..pmiSortByUICount..Caption
+msgid "UI Count"
+msgstr ""
+
+#. frDebugInfoPerformance..pmFiltering..pmiSortBy..pmiSortByUiTime..Caption
+#, fuzzy
+msgid "UI Time"
+msgstr "Mosaico"
 
 #. Programmer's name for it: SAS_ERR_NoMaps
 msgid "Unable to load map(s)! Aborting..."
@@ -6506,6 +6619,10 @@ msgstr "URL a Yandex.Maps"
 #. frmMain..actlstMain..actViewFillingMapMarkGradient..Caption
 msgid "Use Age Gradient"
 msgstr "Usar gradiente de antigüedad"
+
+#. frGeoCalc..rgDatum....Items.Strings
+msgid "Use datum of the current map"
+msgstr ""
 
 #. Programmer's name for it: rsUseDeleted
 msgid "Use Deleted: Object is not exists!"
@@ -6671,6 +6788,10 @@ msgstr ""
 
 msgid "WGS 84 / UTM (6 degree zones)"
 msgstr ""
+
+#. frGeoCalc..rgDatum....Items.Strings
+msgid "WGS84 (default)"
+msgstr "WGS84 (defecto)"
 
 #. frMarksGeneralOptions..grpLine..flwpnlPath..lblLineWidth..Caption
 #. frMarksGeneralOptions..grpPoly..flwpnlPlygonLine..lblPolyLineWidth..Caption
@@ -7375,9 +7496,6 @@ msgstr "Z-Order:"
 
 #~ msgid "SK42"
 #~ msgstr "SK42"
-
-#~ msgid "WGS84 (default)"
-#~ msgstr "WGS84 (defecto)"
 
 #~ msgid "Full screen (F11)"
 #~ msgstr "Pantalla Completa (F11)"
